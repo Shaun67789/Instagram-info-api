@@ -1,0 +1,43 @@
+{
+  "status": "success",
+  "profile": {
+    "username": "instagram",
+    "full_name": "Instagram",
+    "biography": "Bringing you closer to the people and things you love.",
+    "external_url": "https://about.instagram.com/",
+    "followers": 600000000,
+    "following": 100,
+    "posts_count": 7000,
+    "is_private": false,
+    "is_verified": true,
+    "profile_pic_hd": "https://instagram.fabc1-1.fna.fbcdn.net/…jpg",
+    "category": null,
+    "professional_account_type": null
+  },
+  "posts": [
+    {
+      "id": "1234567890",
+      "shortcode": "CabcD123",
+      "caption": "Example post caption",
+      "likes": 1000000,
+      "comments": 5000,
+      "media_type": "GraphImage",
+      "media_url": "https://instagram.fabc1-1.fna.fbcdn.net/…jpg",
+      "timestamp": 1680000000
+    }
+  ],
+  "reels": [
+    {
+      "id": "9876543210",
+      "shortcode": "Cxyz987",
+      "caption": "Example reel caption",
+      "likes": 500000,
+      "comments": 3000,
+      "media_type": "GraphVideo",
+      "media_url": "https://instagram.fabc1-1.fna.fbcdn.net/…mp4",
+      "timestamp": 1680000500
+    }
+  ],
+  "posts_returned": 15,
+  "reels_returned": 3
+}
